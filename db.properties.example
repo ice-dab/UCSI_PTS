@@ -1,0 +1,5 @@
+# Copy to db.properties (same directory) and adjust.
+# Environment variables PTS_DB_URL, PTS_DB_USER, PTS_DB_PASSWORD take precedence.
+db.url=jdbc:mysql://127.0.0.1:3306/pts_db
+db.user=pts_app
+db.password=CHANGE_ME

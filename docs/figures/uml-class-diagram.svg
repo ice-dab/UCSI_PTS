@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="964.8pt" height="1144.8pt" viewBox="0 0 964.8 1144.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-20T09:29:58.179199</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1144.8 
+L 964.8 1144.8 
+L 964.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 223.2 172.8 
+L 223.2 144 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke-dasharray: 10.8,7.2; stroke-dashoffset: 0; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 106.2 496.8 
+L 106.2 468 
+L 316.8 468 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 223.2 468 
+L 223.2 453.6 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 316.8 496.8 
+L 316.8 468 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 457.2 972 
+L 457.2 936 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 751.68 72 
+L 784.8 72 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 576 237.6 
+L 576 180 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 504 324 
+L 424.8 324 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 547.2 404.64 
+L 547.2 691.2 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 273.6 748.8 
+L 338.4 748.8 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 147.6 876.96 
+L 147.6 936 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 21.6 21.6 
+L 424.8 21.6 
+L 424.8 122.4 
+L 21.6 122.4 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 21.6 172.8 
+L 424.8 172.8 
+L 424.8 432 
+L 21.6 432 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 21.6 496.8 
+L 190.8 496.8 
+L 190.8 607.68 
+L 21.6 607.68 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 208.8 496.8 
+L 424.8 496.8 
+L 424.8 626.4 
+L 208.8 626.4 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 504 21.6 
+L 720 21.6 
+L 720 180 
+L 504 180 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 784.8 21.6 
+L 957.6 21.6 
+L 957.6 123.84 
+L 784.8 123.84 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 504 237.6 
+L 878.4 237.6 
+L 878.4 404.64 
+L 504 404.64 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 21.6 691.2 
+L 273.6 691.2 
+L 273.6 876.96 
+L 21.6 876.96 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 338.4 691.2 
+L 576 691.2 
+L 576 914.4 
+L 338.4 914.4 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 21.6 936 
+L 237.6 936 
+L 237.6 1120.32 
+L 21.6 1120.32 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 338.4 972 
+L 576 972 
+L 576 1055.52 
+L 338.4 1055.52 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 619.2 705.6 
+L 936 705.6 
+L 936 943.2 
+L 619.2 943.2 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans'; text-anchor: middle" x="223.2" y="40.807069" transform="rotate(-0 223.2 40.807069)">«interface»</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: middle" x="223.2" y="64.969425" transform="rotate(-0 223.2 64.969425)">Trackable</text>
+   </g>
+   <g id="line2d_12">
+    <path d="M 21.6 76.32 
+L 424.8 76.32 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="93.367069" transform="rotate(-0 30.24 93.367069)">+ getLocation(): String</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="112.087069" transform="rotate(-0 30.24 112.087069)">+ getStatus(): String</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans'; text-anchor: middle" x="223.2" y="192.007069" transform="rotate(-0 223.2 192.007069)">«abstract»</text>
+   </g>
+   <g id="text_6">
+    <text style="font-style: italic; font-weight: 700; font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: middle" x="223.2" y="216.169425" transform="rotate(-0 223.2 216.169425)">TransportVehicle</text>
+   </g>
+   <g id="line2d_13">
+    <path d="M 21.6 227.52 
+L 424.8 227.52 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="244.601494" transform="rotate(-0 30.24 244.601494)">- vehicleId: String</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="263.321494" transform="rotate(-0 30.24 263.321494)">- vehicleName: String</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="282.007069" transform="rotate(-0 30.24 282.007069)">- capacity: int</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="300.727069" transform="rotate(-0 30.24 300.727069)">- currentRoute: String</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="319.481494" transform="rotate(-0 30.24 319.481494)">- status: VehicleStatus</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="338.201494" transform="rotate(-0 30.24 338.201494)">- lastLocation: String</text>
+   </g>
+   <g id="line2d_14">
+    <path d="M 21.6 348.48 
+L 424.8 348.48 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font-style: italic; font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="365.561494" transform="rotate(-0 30.24 365.561494)">+ getVehicleType(): String {abstract}</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="384.247069" transform="rotate(-0 30.24 384.247069)">+ getStatus(): String</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="402.967069" transform="rotate(-0 30.24 402.967069)">+ getLocation(): String</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="421.721494" transform="rotate(-0 30.24 421.721494)">+ displayInfo(): String</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: middle" x="106.2" y="525.76875" transform="rotate(-0 106.2 525.76875)">Bus</text>
+   </g>
+   <g id="line2d_15">
+    <path d="M 21.6 534.24 
+L 190.8 534.24 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="551.287069" transform="rotate(-0 30.24 551.287069)">- busNumber: String</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="570.041494" transform="rotate(-0 30.24 570.041494)">- fuelType: String</text>
+   </g>
+   <g id="line2d_16">
+    <path d="M 21.6 580.32 
+L 190.8 580.32 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="597.401494" transform="rotate(-0 30.24 597.401494)">+ getVehicleType()</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: middle" x="316.8" y="525.769425" transform="rotate(-0 316.8 525.769425)">ElectricBus</text>
+   </g>
+   <g id="line2d_17">
+    <path d="M 208.8 534.24 
+L 424.8 534.24 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="217.44" y="551.321494" transform="rotate(-0 217.44 551.321494)">- batteryLevel: int</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="217.44" y="570.007069" transform="rotate(-0 217.44 570.007069)">- chargingStation: String</text>
+   </g>
+   <g id="line2d_18">
+    <path d="M 208.8 580.32 
+L 424.8 580.32 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="217.44" y="597.401494" transform="rotate(-0 217.44 597.401494)">+ getVehicleType()</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="217.44" y="616.086563" transform="rotate(-0 217.44 616.086563)">+ getStatus()</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: middle" x="612" y="50.56875" transform="rotate(-0 612 50.56875)">Route</text>
+   </g>
+   <g id="line2d_19">
+    <path d="M 504 59.04 
+L 720 59.04 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="512.64" y="76.087069" transform="rotate(-0 512.64 76.087069)">- routeId: String</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="512.64" y="94.807069" transform="rotate(-0 512.64 94.807069)">- routeName: String</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="512.64" y="113.527069" transform="rotate(-0 512.64 113.527069)">- startPoint: String</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="512.64" y="132.247069" transform="rotate(-0 512.64 132.247069)">- endPoint: String</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="512.64" y="151.001494" transform="rotate(-0 512.64 151.001494)">- distanceKm: BigDecimal</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="512.64" y="169.721494" transform="rotate(-0 512.64 169.721494)">- baseFare: BigDecimal</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: middle" x="871.2" y="50.56875" transform="rotate(-0 871.2 50.56875)">RouteStop</text>
+   </g>
+   <g id="line2d_20">
+    <path d="M 784.8 59.04 
+L 957.6 59.04 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="793.44" y="76.087069" transform="rotate(-0 793.44 76.087069)">- name: String</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="793.44" y="94.807069" transform="rotate(-0 793.44 94.807069)">- sequence: int</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="793.44" y="113.527069" transform="rotate(-0 793.44 113.527069)">- offsetMinutes: int</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: middle" x="691.2" y="266.569425" transform="rotate(-0 691.2 266.569425)">TripRecord</text>
+   </g>
+   <g id="line2d_21">
+    <path d="M 504 275.04 
+L 878.4 275.04 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="512.64" y="292.087069" transform="rotate(-0 512.64 292.087069)">- tripId: String</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="512.64" y="310.841494" transform="rotate(-0 512.64 310.841494)">- fare: BigDecimal</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="512.64" y="329.561494" transform="rotate(-0 512.64 329.561494)">- boardedAt: LocalDateTime</text>
+   </g>
+   <g id="line2d_22">
+    <path d="M 504 339.84 
+L 878.4 339.84 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="512.64" y="356.921494" transform="rotate(-0 512.64 356.921494)">+ calculateFare(): BigDecimal</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="512.64" y="375.607069" transform="rotate(-0 512.64 375.607069)">+ printReceipt(): String</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="512.64" y="394.327069" transform="rotate(-0 512.64 394.327069)">+ {static} fareFor(baseFare, passenger)</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: middle" x="147.6" y="720.169425" transform="rotate(-0 147.6 720.169425)">TravelPass</text>
+   </g>
+   <g id="line2d_23">
+    <path d="M 21.6 728.64 
+L 273.6 728.64 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="745.687069" transform="rotate(-0 30.24 745.687069)">- passId: String</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="764.406562" transform="rotate(-0 30.24 764.406562)">- passType: PassType</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="783.161494" transform="rotate(-0 30.24 783.161494)">- balance: BigDecimal</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="801.881494" transform="rotate(-0 30.24 801.881494)">- expiryDate: LocalDate</text>
+   </g>
+   <g id="line2d_24">
+    <path d="M 21.6 812.16 
+L 273.6 812.16 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="829.241494" transform="rotate(-0 30.24 829.241494)">+ deductFare(amount): boolean</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="847.926562" transform="rotate(-0 30.24 847.926562)">+ topUp(amount)</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="866.681494" transform="rotate(-0 30.24 866.681494)">+ isExpired(): boolean</text>
+   </g>
+   <g id="text_52">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: middle" x="457.2" y="720.16875" transform="rotate(-0 457.2 720.16875)">Passenger</text>
+   </g>
+   <g id="line2d_25">
+    <path d="M 338.4 728.64 
+L 576 728.64 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="347.04" y="745.687069" transform="rotate(-0 347.04 745.687069)">- passengerId: String</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="347.04" y="764.407069" transform="rotate(-0 347.04 764.407069)">- name: String</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="347.04" y="783.161494" transform="rotate(-0 347.04 783.161494)">- email: String</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="347.04" y="801.847069" transform="rotate(-0 347.04 801.847069)">- phone: String</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="347.04" y="820.601494" transform="rotate(-0 347.04 820.601494)">- discountRate: BigDecimal</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="347.04" y="839.321494" transform="rotate(-0 347.04 839.321494)">- travelPass: TravelPass</text>
+   </g>
+   <g id="line2d_26">
+    <path d="M 338.4 849.6 
+L 576 849.6 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="347.04" y="866.647069" transform="rotate(-0 347.04 866.647069)">+ getDiscountRate()</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="347.04" y="885.401494" transform="rotate(-0 347.04 885.401494)">+ getTravelPass()</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="347.04" y="904.121494" transform="rotate(-0 347.04 904.121494)">+ setTravelPass(pass)</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans'; text-anchor: middle" x="129.6" y="955.207069" transform="rotate(-0 129.6 955.207069)">«enumeration»</text>
+   </g>
+   <g id="text_63">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: middle" x="129.6" y="979.36875" transform="rotate(-0 129.6 979.36875)">PassType</text>
+   </g>
+   <g id="line2d_27">
+    <path d="M 21.6 990.72 
+L 237.6 990.72 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="1007.766562" transform="rotate(-0 30.24 1007.766562)">DAILY</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="1026.486562" transform="rotate(-0 30.24 1026.486562)">WEEKLY</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="1045.206563" transform="rotate(-0 30.24 1045.206563)">MONTHLY</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="1063.926563" transform="rotate(-0 30.24 1063.926563)">STUDENT</text>
+   </g>
+   <g id="line2d_28">
+    <path d="M 21.6 1074.24 
+L 237.6 1074.24 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="1091.321494" transform="rotate(-0 30.24 1091.321494)">- fee: BigDecimal</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="30.24" y="1110.041494" transform="rotate(-0 30.24 1110.041494)">- validityDays: int</text>
+   </g>
+   <g id="text_70">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: middle" x="457.2" y="1000.969425" transform="rotate(-0 457.2 1000.969425)">StudentPassenger</text>
+   </g>
+   <g id="line2d_29">
+    <path d="M 338.4 1009.44 
+L 576 1009.44 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="347.04" y="1026.487069" transform="rotate(-0 347.04 1026.487069)">- studentId: String</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="347.04" y="1045.207069" transform="rotate(-0 347.04 1045.207069)">- university: String</text>
+   </g>
+   <g id="text_73">
+    <text style="font-weight: 700; font-size: 17.28px; font-family: 'DejaVu Sans'; text-anchor: middle" x="777.6" y="731.689425" transform="rotate(-0 777.6 731.689425)">Notation</text>
+   </g>
+   <g id="line2d_30">
+    <path d="M 619.2 745.92 
+L 936 745.92 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 636.48 771.84 
+L 691.2 771.84 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans'; text-anchor: start" x="724.32" y="775.207069" transform="rotate(-0 724.32 775.207069)">Inheritance (extends)</text>
+   </g>
+   <g id="line2d_32">
+    <path d="M 636.48 803.52 
+L 691.2 803.52 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke-dasharray: 10.8,7.2; stroke-dashoffset: 0; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans'; text-anchor: start" x="724.32" y="806.887069" transform="rotate(-0 724.32 806.887069)">Implements an interface</text>
+   </g>
+   <g id="line2d_33">
+    <path d="M 659.52 835.2 
+L 708.48 835.2 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans'; text-anchor: start" x="724.32" y="838.567069" transform="rotate(-0 724.32 838.567069)">Composition (part of)</text>
+   </g>
+   <g id="line2d_34">
+    <path d="M 636.48 866.88 
+L 708.48 866.88 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans'; text-anchor: start" x="724.32" y="870.247069" transform="rotate(-0 724.32 870.247069)">Association (many to one)</text>
+   </g>
+   <g id="line2d_35">
+    <path d="M 636.48 898.56 
+L 708.48 898.56 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8"/>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans'; text-anchor: start" x="724.32" y="901.927069" transform="rotate(-0 724.32 901.927069)">Association</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 11.52px; font-family: 'DejaVu Sans Mono'; text-anchor: start" x="636.48" y="928.94355" transform="rotate(-0 636.48 928.94355)">+ public     - private</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 223.2 122.4 
+L 234 144 
+L 212.4 144 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 223.2 432 
+L 234 453.6 
+L 212.4 453.6 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 457.2 914.4 
+L 468 936 
+L 446.4 936 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 720 72 
+L 735.84 62.496 
+L 751.68 72 
+L 735.84 81.504 
+z
+" clip-path="url(#p7a0d619ade)" style="stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 582.48 192.96 
+L 576 180 
+L 569.52 192.96 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 437.76 317.52 
+L 424.8 324 
+L 437.76 330.48 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_38">
+    <path d="M 540.72 678.24 
+L 547.2 691.2 
+L 553.68 678.24 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_39">
+    <path d="M 141.12 923.04 
+L 147.6 936 
+L 154.08 923.04 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 708.48 771.84 
+L 691.2 780.48 
+L 691.2 763.2 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 708.48 803.52 
+L 691.2 812.16 
+L 691.2 794.88 
+z
+" clip-path="url(#p7a0d619ade)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 636.48 835.2 
+L 648 828 
+L 659.52 835.2 
+L 648 842.4 
+z
+" clip-path="url(#p7a0d619ade)" style="stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_40">
+    <path d="M 695.52 873.36 
+L 708.48 866.88 
+L 695.52 860.4 
+" clip-path="url(#p7a0d619ade)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 12.24px; font-family: 'DejaVu Sans'; text-anchor: start" x="722.88" y="98.219531" transform="rotate(-0 722.88 98.219531)">1</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 12.24px; font-family: 'DejaVu Sans'; text-anchor: start" x="743.04" y="98.219531" transform="rotate(-0 743.04 98.219531)">2..*</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 12.24px; font-family: 'DejaVu Sans'; text-anchor: start" x="584.64" y="226.379531" transform="rotate(-0 584.64 226.379531)">*</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 12.24px; font-family: 'DejaVu Sans'; text-anchor: start" x="584.64" y="199.019531" transform="rotate(-0 584.64 199.019531)">1</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 12.24px; font-family: 'DejaVu Sans'; text-anchor: start" x="430.56" y="312.779531" transform="rotate(-0 430.56 312.779531)">1</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 12.24px; font-family: 'DejaVu Sans'; text-anchor: start" x="486.72" y="312.779531" transform="rotate(-0 486.72 312.779531)">*</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 12.24px; font-family: 'DejaVu Sans'; text-anchor: start" x="555.84" y="423.659531" transform="rotate(-0 555.84 423.659531)">*</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 12.24px; font-family: 'DejaVu Sans'; text-anchor: start" x="555.84" y="678.539531" transform="rotate(-0 555.84 678.539531)">1</text>
+   </g>
+   <g id="text_88">
+    <text style="font-style: italic; font-size: 12.24px; font-family: 'DejaVu Sans'; text-anchor: middle" x="306" y="736.140009" transform="rotate(-0 306 736.140009)">holds</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 12.24px; font-family: 'DejaVu Sans'; text-anchor: start" x="277.92" y="767.819531" transform="rotate(-0 277.92 767.819531)">0..1</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 12.24px; font-family: 'DejaVu Sans'; text-anchor: start" x="316.8" y="767.819531" transform="rotate(-0 316.8 767.819531)">1</text>
+   </g>
+   <g id="text_91">
+    <text style="font-style: italic; font-size: 12.24px; font-family: 'DejaVu Sans'; text-anchor: start" x="156.24" y="909.659531" transform="rotate(-0 156.24 909.659531)">uses</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7a0d619ade">
+   <rect x="0" y="0" width="964.8" height="1144.8"/>
+  </clipPath>
+ </defs>
+</svg>
