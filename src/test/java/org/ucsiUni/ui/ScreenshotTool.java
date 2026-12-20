@@ -53,14 +53,27 @@ public final class ScreenshotTool {
         new DemoData(database, new PasswordHasher()).seedIfEmpty();
         Screens.Ctx ctx = Main.newCtx(database);
         // The database ships without passengers: create real throwaway accounts through the services, remove them after.
-        String tag = "shot" + System.nanoTime();
-        String regEmail = tag + " rider";
-        String stuEmail = tag + " student";
+        String tag = "passenger1";
+        String regEmail = "passenger1";
+        String stuEmail = "student1";
+        try (java.sql.Connection c = database.getConnection();
+             java.sql.PreparedStatement ps = c.prepareStatement(
+                     "SELECT COUNT(*) FROM accounts WHERE email IN (?, ?)")) {
+            ps.setString(1, regEmail);
+            ps.setString(2, stuEmail);
+            try (java.sql.ResultSet rs = ps.executeQuery()) {
+                rs.next();
+                if (rs.getInt(1) > 0) {
+                    throw new IllegalStateException("Accounts passenger1 or student1 already exist; not touching them.");
+                }
+            }
+        }
         try {
             prepareAccounts(ctx, tag, regEmail, stuEmail);
             run(args, ctx, regEmail, stuEmail);
         } finally {
-            cleanup(database, tag);
+            cleanup(database, regEmail);
+            cleanup(database, stuEmail);
         }
     }
 
@@ -80,7 +93,7 @@ public final class ScreenshotTool {
     }
 
     private static void cleanup(Database database, String tag) throws Exception {
-        String like = tag + "%";
+        String like = tag; // exact login name, no wildcard
         String[] sql = {
             "DELETE t FROM trip_records t JOIN passengers p ON p.id = t.passenger_id JOIN accounts a ON a.id = p.account_id WHERE a.email LIKE ?",
             "DELETE x FROM pass_transactions x JOIN travel_passes tp ON tp.id = x.pass_id JOIN passengers p ON p.id = tp.passenger_id JOIN accounts a ON a.id = p.account_id WHERE a.email LIKE ?",

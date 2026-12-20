@@ -87,4 +87,4 @@ Each layer calls only the layer below it: UI, services, DAOs, database. [docs/AR
 
 ## Credits
 
-The class model (TransportVehicle, Bus, ElectricBus, Passenger, StudentPassenger, TravelPass, PassType, Route) started from the object-oriented design stage written by a teammate. The GUI, the database, the services and the tests build on it. Section 3.3 of the report shows how the two stages fit together.
+The class model (TransportVehicle, Bus, ElectricBus, Passenger, StudentPassenger, TravelPass, PassType, Route) started from the object-oriented design stage written by Faiz Hafidz Muhammad Prananto. The GUI, the database, the services and the tests build on it. Section 3.3 of the report shows how the two stages fit together.
